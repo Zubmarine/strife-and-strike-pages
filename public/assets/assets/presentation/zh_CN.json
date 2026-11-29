@@ -4,6 +4,26 @@
   "data": {
     "characters": [
       {
+        "id": "c02a5872-b017-4ea3-af93-db208793fd3b",
+        "wikiId": "character_tu_yu",
+        "name": "涂聿"
+      },
+      {
+        "id": "36dbdea0-2199-4dcc-8879-15d7d09ff3db",
+        "wikiId": "character_asteron",
+        "name": "辰辉"
+      },
+      {
+        "id": "2c3babff-e056-40f1-b4d6-5e74f84f10cb",
+        "wikiId": "character_jiang_daqiao",
+        "name": "江大桥"
+      },
+      {
+        "id": "1a007e16-0a60-45a6-b2ee-e0cc26536e39",
+        "wikiId": "character_shen_fengyu",
+        "name": "沈丰余"
+      },
+      {
         "id": "06e5d564-6595-40ce-8b65-3822378ea2ba",
         "wikiId": "character_andrenin",
         "name": "安德宁",
@@ -683,7 +703,7 @@
         "id": "fa6f3472-f83c-491d-b750-287f2ba035f0",
         "wikiId": "card_glory_road",
         "name": "荣光循途",
-        "description": "自身获得强度为1、层数为1的【磨砺】"
+        "description": "本次行动结算后，自身获得强度为1、层数为1的【磨砺】"
       },
       {
         "id": "3c852bbb-7038-4b3e-a5b0-0d1c96516bf3",
@@ -785,7 +805,7 @@
         "id": "d251ba17-bf71-4de8-b770-68db6b3d2e5b",
         "wikiId": "card_homology",
         "name": "同调",
-        "description": "自身和目标交换所有状态效果"
+        "description": "自身和目标交换所有状态效果，保留各状态原有的衰减节点"
       },
       {
         "id": "5100512a-e73b-4bdc-a537-672a26ae32ba",
@@ -1161,7 +1181,7 @@
         "id": "7667ab5a-a9c7-418c-98be-54ec5e0e4934",
         "wikiId": "skill_final_hope",
         "name": "最后的希望",
-        "description": "修改一次骰点结果",
+        "description": "修改一次骰点结果，可以响应自己的掷骰",
         "comment": "任意时刻发动"
       },
       {
@@ -1360,6 +1380,48 @@
       }
     ],
     "traits": [
+      {
+        "id": "de92b40a-40c0-4c8b-873d-5e6ff046abf6",
+        "wikiId": "trait_karmic_hindrance",
+        "name": "业障",
+        "description": "个人轮次结束时，获得等同于#自身手牌数#2倍的【业】；攻击时，每携带1张手牌则#转移#自身3点$业$至攻击目标"
+      },
+      {
+        "id": "8ae15bf2-d757-4540-8dd8-5a3616a92280",
+        "wikiId": "trait_detachment",
+        "name": "无执",
+        "description": "个人轮次结束时，获得等同于#自身手牌上限-自身手牌数#的【空】"
+      },
+      {
+        "id": "93f76a73-7322-4da4-bce4-0e7d80ddaf58",
+        "wikiId": "trait_fourfold_invocation",
+        "name": "四相星召",
+        "description": "自身行动结算后，若打出的牌合计有至少4个标签（重复标签照计），从抽取结束后的通用技能池随机复制一个原始CD≥5的技能，使用1次后移除。"
+      },
+      {
+        "id": "1e15392d-a1d9-4ec1-9eae-ece7574a9274",
+        "wikiId": "trait_odd_recurrence",
+        "name": "奇律回环",
+        "description": "自身第奇数次释放技能时，若该技能的原始CD≥5，则自身所有技能CD-3，否则清空该技能当前CD。每个全局回合至多触发2次。"
+      },
+      {
+        "id": "71be84a6-2ca4-48b0-9028-840009dee1da",
+        "wikiId": "trait_onerous_march",
+        "name": "负重前行",
+        "description": "非友方角色手牌净增加时，每增加1张使其防御力-3。其通过行动打出手牌或通过特质、技能使手牌生效时，每1张使其攻击力-3。两项分别累计，从各自第3张起，每张改为-5。全局回合开始时清空。"
+      },
+      {
+        "id": "dbe6e7d1-0b1a-4702-9209-5442ad93e616",
+        "wikiId": "trait_tripod_divide",
+        "name": "鼎足分羹",
+        "description": "任意角色的出牌行动结算后，若其打出#至少3张#牌，你#可以选择#其中的牌加入手牌，张数为本次出牌总数的1/3（向下取整）。"
+      },
+      {
+        "id": "92dc0794-ee12-419d-be5e-25c7a8964409",
+        "wikiId": "trait_shared_track",
+        "name": "韦编同辙",
+        "description": "自身通过行动累计打出#3张同名牌#后，从第4张起，该牌的效果$替换$为本次行动消耗的行动点-1（这张牌不消耗行动点，不可无效化）。"
+      },
       {
         "id": "43294639-41e8-4a5b-a7e1-a4725c72d1cb",
         "wikiId": "trait_kindness",
@@ -1772,7 +1834,7 @@
         "id": "cd8fb8ca-2654-49da-b6b3-9ae5088633c6",
         "wikiId": "trait_reversi",
         "name": "黑白棋",
-        "description": "开场时，自身获得8枚$黑棋$；在场时，所有角色在攻击后获得一枚$棋子$，角色轮次结束时依照剩余手牌数为#奇数#/#偶数#将自身所有棋子翻为$黑棋$/$白棋$；个人轮次结束时，$偷取$持有棋子颜色与奥赛罗不同的非友方角色2.5*场上棋子总数的生命值（向下取整）"
+        "description": "开场时，自身获得8枚$黑棋$；在场时，所有角色在攻击后获得一枚【棋子】；个人轮次结束时，$偷取$持有棋子颜色与奥赛罗不同的非友方角色2.5*场上棋子总数的生命值（向下取整）"
       },
       {
         "id": "efb95836-d1ee-43e5-a8a9-44b02d4e30df",
@@ -2024,7 +2086,7 @@
         "id": "b50e5dd7-e526-4d79-96a5-8378227526eb",
         "wikiId": "trait_preparedness",
         "name": "有备无患",
-        "description": "#摸牌阶段无法摸牌#，手牌数小于3时立刻摸牌补至3张（不可无效化）；个人轮次开始阶段，#可以选择#将任意张手牌标记为$储备粮$，#可以选择#去除任意数量的$储备粮$标记；至多存在3张$储备粮$，不计入手牌，不可被打出、抽取、弃置，可以被揭露"
+        "description": "手牌上限为3；#摸牌阶段无法摸牌#，手牌数小于3时立刻摸牌补至3张（不可无效化）；个人轮次开始阶段，#可以选择#将任意张手牌标记为$储备粮$，#可以选择#去除任意数量的$储备粮$标记；至多存在3张$储备粮$，不计入手牌，不可被打出、抽取、弃置，可以被揭露"
       }
     ],
     "statuses": [
@@ -2546,6 +2608,26 @@
     ],
     "marks": [
       {
+        "id": "mark_karma",
+        "name": "业",
+        "description": "每有8点$业$，自身手牌上限-1；自身弃牌阶段时，每弃1张牌，减少4点$业$"
+      },
+      {
+        "id": "mark_emptiness",
+        "name": "空",
+        "description": "每有8点$空$，个人轮次开始时获得1点行动点"
+      },
+      {
+        "id": "mark_onerous_attack",
+        "name": "负重·攻击降低",
+        "description": "表示本全局回合因【负重前行】降低的攻击力，于下一个全局回合开始时清空。"
+      },
+      {
+        "id": "mark_onerous_defense",
+        "name": "负重·防御降低",
+        "description": "表示本全局回合因【负重前行】降低的防御力，于下一个全局回合开始时清空。"
+      },
+      {
         "id": "mark_defense_penetration",
         "name": "穿透百分比",
         "description": "表示忽略目标防御力的百分比，随当前攻击修正和手牌数量变化。"
@@ -2580,12 +2662,12 @@
       {
         "id": "mark_black_piece",
         "name": "黑棋",
-        "description": "黑色的棋子。"
+        "description": "个人轮次结束时，若自身手牌数为偶数，则变为【白棋】"
       },
       {
         "id": "mark_white_piece",
         "name": "白棋",
-        "description": "白色的棋子。"
+        "description": "个人轮次结束时，若自身手牌数为奇数，则变为【黑棋】"
       },
       {
         "id": "mark_time_seal",
@@ -2600,12 +2682,12 @@
       {
         "id": "othello_black_piece",
         "name": "黑棋",
-        "description": "黑色的棋子。"
+        "description": "个人轮次结束时，若自身手牌数为偶数，则变为【白棋】"
       },
       {
         "id": "othello_white_piece",
         "name": "白棋",
-        "description": "白色的棋子。"
+        "description": "个人轮次结束时，若自身手牌数为奇数，则变为【黑棋】"
       },
       {
         "id": "mark_dark_energy",
@@ -2614,6 +2696,17 @@
       }
     ],
     "races": [
+      {
+        "id": "3584658e-ddfb-4adb-a1a5-9772c75e48bf",
+        "wikiId": "race_agent_tu",
+        "name": "代行人"
+      },
+      {
+        "id": "b1a5bde6-7fac-42dd-9da5-325e9e1fc08c",
+        "wikiId": "race_agent_asteron",
+        "name": "代行人",
+        "description": "释放技能后，回复1点行动点。"
+      },
       {
         "id": "3368046d-2486-41ee-bbc0-92157047262f",
         "wikiId": "race_agent_aatin",
@@ -2841,6 +2934,36 @@
       }
     ],
     "terms": [
+      {
+        "id": "61951e5d-d2be-4d02-a34c-b5b7f6a468af",
+        "wikiId": "term_black_and_white_piece",
+        "name": "棋子",
+        "description": "【黑棋】或【白棋】均属于棋子"
+      },
+      {
+        "id": "18f743be-1014-45e3-8ee3-477d2db098ec",
+        "wikiId": "term_black_piece",
+        "name": "黑棋",
+        "description": "个人轮次结束时，若自身手牌数为偶数，则变为【白棋】"
+      },
+      {
+        "id": "941bac2c-13e8-49cb-974d-69b22f08988d",
+        "wikiId": "term_white_piece",
+        "name": "白棋",
+        "description": "个人轮次结束时，若自身手牌数为奇数，则变为【黑棋】"
+      },
+      {
+        "id": "288ebd1a-221b-425e-8a5e-a90f5d0edcf8",
+        "wikiId": "term_karma",
+        "name": "业",
+        "description": "每有8点$业$，自身手牌上限-1；自身弃牌阶段时，每弃1张牌，减少4点$业$"
+      },
+      {
+        "id": "739f493d-0701-43bc-9f33-a53c8c507ad2",
+        "wikiId": "term_emptiness",
+        "name": "空",
+        "description": "每有8点$空$，个人轮次开始时获得1点行动点"
+      },
       {
         "id": "reserve_grain",
         "name": "储备粮",
